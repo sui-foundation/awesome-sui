@@ -247,6 +247,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/Talus-Network) - [Quick Start](https://docs.talus.network/getting-started/math-branching-quickstart)
 - [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
 - [Eliza](https://github.com/elizaOS/eliza) - Autonomous agents for everyone.
+- [Starport](https://starport.wal.app) - Agent-first commerce for Sui merchants. Agents curate products over MCP; the buyer signs the Sui transaction. (Testnet preview.)
+  - [Documentation](https://starport.wal.app/agents) - [Agent card](https://starport.wal.app/.well-known/agent-card.json)
 
 ## Infrastructure as Code
 
