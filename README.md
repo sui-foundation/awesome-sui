@@ -243,6 +243,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 ## AI
 - [Mysten Labs Agent Skills](https://github.com/MystenLabs/skills) - Reusable agent skills for building on Sui with Claude Code, Cursor, Codex, and other AI coding agents.
+- [Agent Primitives (ap)](https://github.com/xgbtxy/ap) - Zero-dependency pure-Rust CLI and 37-tool MCP server with native Sui Move 2024 AST symbol mapping, Move.toml dependency graphs, and 6-axis Move DeFi security surface scanning for AI coding agents.
 - [Talus](https://docs.talus.network/) - Build autonomous digital economy powered by Sui.
   - [GitHub](https://github.com/Talus-Network) - [Quick Start](https://docs.talus.network/getting-started/math-branching-quickstart)
 - [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
