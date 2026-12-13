@@ -163,6 +163,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - [PTB Studio](https://ptb.studio) - Visual Programmable Transaction Block Builder.
   - [Documentation](https://suicookbook.com/ptb-studio.html)
 - [Indexer generator](https://www.npmjs.com/package/sui-events-indexer) - Code generating tool that will generate an indexer given a smart contract for all the events present. After that the user should remove unwanted events and fix the database schema and handlers (that write to the DB) according to their needs. The tool is written in TypeScript and uses Prisma as an ORM.
+- [deepbook-inspector (SuiKit)](https://github.com/suikit/deepbook-inspector) - Read-only CLI that inspects a DeepBook V3 BalanceManager: free/locked/settled balances, open orders, and a DEEP fee-health check that predicts MoveAbort code 3. Built on public SDKs only (MIT).
 
 ### Smart Contract Toolkits
 
