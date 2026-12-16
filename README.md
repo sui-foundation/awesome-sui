@@ -206,6 +206,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/0xobelisk/dubhe/tree/main/crates/dubhe-indexer) - [API Documentation](https://dubhe-docs.obelisk.build/dubhe/sui/indexer)
 - Surflux <a href="https://surflux.dev"><img alt="Surflux logo" src="media/surflux_logo.svg" width="15" /></a> - Developer infrastructure for Sui. Build production-ready apps with powerful APIs, indexing, and real-time data streams.
   - [Homepage](https://surflux.dev/) - [Documentation](https://docs.surflux.dev/) - [Blog](https://surflux.dev/blog)
+- Tide - Full-history Sui data APIs (REST, SQL, GraphQL, and gRPC) with WebSocket subscriptions, replayable SSE streams, and signed webhooks.
+  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
 
 ## Explorers
 
@@ -223,6 +225,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/suiware/sui-explorer) - [Further Information](details/explorer_local_sui_explorer.md)
 - Suimon - Powerful command line tool designed to provide detailed dashboards for monitoring the Sui network.
   - [GitHub](https://github.com/bartosian/suimon) - [Further Information](details/explorer_suimon.md)
+- Tide - Sui Mainnet block explorer and analytics platform with plain-language transactions, market data, validator views, and custom SQL dashboards.
+  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
 
 ## Oracles
 
@@ -247,6 +251,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/Talus-Network) - [Quick Start](https://docs.talus.network/getting-started/math-branching-quickstart)
 - [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
 - [Eliza](https://github.com/elizaOS/eliza) - Autonomous agents for everyone.
+- [Tide](https://tide.ad/docs/agents) - Hosted MCP server for querying Sui state with x402 USDC pay-per-call APIs and agent activity tracking.
 
 ## Infrastructure as Code
 
