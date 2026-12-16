@@ -114,6 +114,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/MystenLabs/ts-sdks/tree/main/packages/wallet-standard) - [Documentation](https://docs.sui.io/standards/wallet-standard)
 - [CoinMeta (Polymedia)](https://github.com/juzybits/polymedia-coinmeta) - Library for fetching coin metadata for Sui coins.
 - [Dubhe Client BCS Decoding (Dubhe Engine)](https://github.com/0xobelisk/dubhe-docs/blob/main/pages/dubhe/sui/client.mdx#bcs-data-decoding) - Library for supports automatic parsing of BCS types based on contract metadata information and automatic conversion formatting.
+- [chainpq (Sui adapter)](https://github.com/Pantani/chainpq/tree/main/adapters/sui) - Experimental Go toolkit for post-quantum Sui accounts: builds and verifies Sui's native ML-DSA-65 signature format (including multisig) from PQHD-derived keys.
 
 ## dApp Development
 
