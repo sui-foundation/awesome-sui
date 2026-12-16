@@ -114,6 +114,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [GitHub](https://github.com/MystenLabs/ts-sdks/tree/main/packages/wallet-standard) - [Documentation](https://docs.sui.io/standards/wallet-standard)
 - [CoinMeta (Polymedia)](https://github.com/juzybits/polymedia-coinmeta) - Library for fetching coin metadata for Sui coins.
 - [Dubhe Client BCS Decoding (Dubhe Engine)](https://github.com/0xobelisk/dubhe-docs/blob/main/pages/dubhe/sui/client.mdx#bcs-data-decoding) - Library for supports automatic parsing of BCS types based on contract metadata information and automatic conversion formatting.
+- sui-multi-client - A drop-in `@mysten/sui` client that sends each call over gRPC or GraphQL and falls back to the other transport when one fails, with per-attempt timeouts and a circuit breaker for unhealthy endpoints.
+  - [GitHub](https://github.com/berk-turan/sui-multi-client) - [npm](https://www.npmjs.com/package/sui-multi-client)
 
 ## dApp Development
 
