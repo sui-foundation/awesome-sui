@@ -155,6 +155,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 
 - RPC Tools (Polymedia) - A webapp that lets users find the fastest RPC for their location.
   - [GitHub](https://github.com/juzybits/polymedia-rpcs) - [Documentation](https://rpcs.polymedia.app/)
+- Sui Dev Pulse - Read-only status page for the dev services status.sui.io doesn't cover (faucets with live balance, GraphQL, gRPC, Walrus, explorers on all networks, checked every 5 min), plus tested JSON-RPC to GraphQL examples and an error lookup.
+  - [Homepage](https://suidevpulse.xyz) - [GitHub](https://github.com/isaacessuman/sui-dev-pulse)
 - [Polymedia Commando (Polymedia)](https://github.com/juzybits/polymedia-commando) - Sui command line tools to help with Sui airdrops (send coins to many addresses), gather data from different sources (Sui RPCs, Indexer.xyz, Suiscan), and more.
 - [YubiSui (MystenLabs)](https://github.com/MystenLabs/yubigen) - Create a Sui Wallet inside a yubikey and sign Sui transactions with it.
 - [`sui-dapp-kit-theme-creator`](https://sui-dapp-kit-theme-creator.app/) - Build custom Sui dApp Kit themes.
