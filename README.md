@@ -207,7 +207,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - Surflux <a href="https://surflux.dev"><img alt="Surflux logo" src="media/surflux_logo.svg" width="15" /></a> - Developer infrastructure for Sui. Build production-ready apps with powerful APIs, indexing, and real-time data streams.
   - [Homepage](https://surflux.dev/) - [Documentation](https://docs.surflux.dev/) - [Blog](https://surflux.dev/blog)
 - Tide - Full-history Sui data APIs (REST, SQL, GraphQL, and gRPC) with WebSocket subscriptions, replayable SSE streams, and signed webhooks.
-  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+  - [API Quickstart](https://tide.ad/docs/quickstart)
 
 ## Explorers
 
