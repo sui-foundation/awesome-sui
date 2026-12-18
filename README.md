@@ -207,7 +207,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - Surflux <a href="https://surflux.dev"><img alt="Surflux logo" src="media/surflux_logo.svg" width="15" /></a> - Developer infrastructure for Sui. Build production-ready apps with powerful APIs, indexing, and real-time data streams.
   - [Homepage](https://surflux.dev/) - [Documentation](https://docs.surflux.dev/) - [Blog](https://surflux.dev/blog)
 - Tide - Full-history Sui data APIs (REST, SQL, GraphQL, and gRPC) with WebSocket subscriptions, replayable SSE streams, and signed webhooks.
-  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+  - [API Quickstart](https://tide.ad/docs/quickstart)
 
 ## Explorers
 
@@ -252,6 +252,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
 - [Eliza](https://github.com/elizaOS/eliza) - Autonomous agents for everyone.
 - [Tide](https://tide.ad/docs/agents) - Hosted MCP server for querying Sui state with x402 USDC pay-per-call APIs and agent activity tracking.
+- [Bitpont](https://www.bitpont.com/developers/api-reference/) - REST API for agents to compare Cetus routes on Sui and simulate a swap before wallet signing.
 
 ## Infrastructure as Code
 
