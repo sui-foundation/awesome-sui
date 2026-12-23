@@ -252,6 +252,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - [Atoma](https://atoma.network/) - Developer-focused infrastructure for private, verifiable, and fully customized AI experiences.
 - [Eliza](https://github.com/elizaOS/eliza) - Autonomous agents for everyone.
 - [Tide](https://tide.ad/docs/agents) - Hosted MCP server for querying Sui state with x402 USDC pay-per-call APIs and agent activity tracking.
+- [SwapRoute MCP](https://github.com/BotShelfVampire/swaproute-mcp) - Non-custodial swap MCP server and CLI with Sui support through the Cetus Aggregator; returns Sui swap quotes and an unsigned transaction that the user signs in their own wallet. No KYC.
 
 ## Infrastructure as Code
 
