@@ -97,6 +97,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - [FlowX SDK](https://github.com/FlowX-Finance/sdk) - The official FlowX TypeScript SDK that allows developers to interact with FlowX protocols using the TypeScript programming language.
 - [7k Aggregator SDK](https://github.com/7k-ag/7k-sdk-ts) - The TypeScript SDK for interacting with 7k Aggregator protocol.
 - [Hop Aggregator SDK](https://docs.hop.ag/hop-sdk) - The TypeScript SDK for interacting with Hop Aggregator.
+- [Xebra SDK](https://www.npmjs.com/package/@xebra/sdk) - TypeScript SDK for moving native USDC between Sui and other chains over Circle CCTP. Returns unsigned transactions for the user's wallet to sign.
+  - [GitHub](https://github.com/xebra-org/xebra/tree/main/packages/sdk) - [Documentation](https://docs.xebra.exchange/docs/sdk)
 
 ### Client Libraries
 
