@@ -208,6 +208,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [Homepage](https://surflux.dev/) - [Documentation](https://docs.surflux.dev/) - [Blog](https://surflux.dev/blog)
 - Tide - Full-history Sui data APIs (REST, SQL, GraphQL, and gRPC) with WebSocket subscriptions, replayable SSE streams, and signed webhooks.
   - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+- Sui APR Compass - Open JSON data on Sui lending: deposit and borrow rates, collateral terms and vaults across lending apps, read from on-chain objects every 5 minutes, with 180 days of daily history. No API key.
+  - [Homepage](https://suiaprcompass.com/) - [GitHub](https://github.com/Sukleta03/sui-lending-rates) - [Documentation](https://suiaprcompass.com/about#data)
 
 ## Explorers
 
