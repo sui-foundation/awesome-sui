@@ -208,6 +208,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [Homepage](https://surflux.dev/) - [Documentation](https://docs.surflux.dev/) - [Blog](https://surflux.dev/blog)
 - Tide - Full-history Sui data APIs (REST, SQL, GraphQL, and gRPC) with WebSocket subscriptions, replayable SSE streams, and signed webhooks.
   - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+- DexPaprika - DEX data API covering Sui. Pools, tokens, and OHLCV candles over REST, plus live token prices over SSE.
+  - [Homepage](https://dexpaprika.com/api/sui) - [Documentation](https://docs.dexpaprika.com) - [Pricing](https://dexpaprika.com/api/pricing)
 
 ## Explorers
 
