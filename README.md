@@ -228,7 +228,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - Suimon - Powerful command line tool designed to provide detailed dashboards for monitoring the Sui network.
   - [GitHub](https://github.com/bartosian/suimon) - [Further Information](details/explorer_suimon.md)
 - Tide - Sui Mainnet block explorer and analytics platform with plain-language transactions, market data, validator views, and custom SQL dashboards.
-  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+  - [Documentation](https://tide.ad/docs)
 
 ## Oracles
 
