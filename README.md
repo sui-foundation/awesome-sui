@@ -39,6 +39,8 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
   - [Homepage](https://www.bitslab.xyz/bitslabide) - [IDE](https://ide.bitslab.xyz/) - [Tutorial](https://www.youtube.com/watch?v=-9-WkqQwtu8) - [Further Information](details/ide_bitslab.md)
 - ChainIDE - Move Cloud-Powered Development Platform.
   - [Homepage](https://chainide.com) - [Documentation](https://chainide.gitbook.io/chainide-english-1/ethereum-ide-1/9.-sui-ide) - [IDE](https://chainide.com/s/sui) - [Further Information](details/ide_chainide.md)
+- Solve · Cradle - Cross-chain smart contract compiler and browser IDE. Write a contract once in CradleScript and it produces a Move package for Sui, plus builds for EVM, Solana, NEAR, Polkadot and Aptos. Early tool, no external audit yet.
+  - [Homepage](https://solvelang.com) - [IDE](https://cradle.solvelang.com)
 
 ### Desktop IDEs
 
@@ -226,7 +228,7 @@ Sui is the first Blockchain built for internet scale, enabling fast, scalable, a
 - Suimon - Powerful command line tool designed to provide detailed dashboards for monitoring the Sui network.
   - [GitHub](https://github.com/bartosian/suimon) - [Further Information](details/explorer_suimon.md)
 - Tide - Sui Mainnet block explorer and analytics platform with plain-language transactions, market data, validator views, and custom SQL dashboards.
-  - [Homepage](https://tide.ad/) - [Documentation](https://tide.ad/docs)
+  - [Documentation](https://tide.ad/docs)
 
 ## Oracles
 
